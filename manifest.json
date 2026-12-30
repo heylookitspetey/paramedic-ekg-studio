@@ -1,0 +1,9 @@
+{
+  "name": "Paramedic EKG Mastery Studio",
+  "short_name": "EKG Studio",
+  "description": "Deep-dive 4-lead and 12-lead EKG study studio, interactive calipers, and NREMT cardiology simulator for paramedic students.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b0f14",
+  "theme_color": "#0284c7"
+}
